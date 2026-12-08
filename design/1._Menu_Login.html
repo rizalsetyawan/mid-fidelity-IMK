@@ -1,0 +1,172 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>1. Menu Login — SIA UIN Sunan Kalijaga</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="5696c24f58ef80a5===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'canvas': '#F5F5F7',
+        'divider': '#E5E5EA',
+        'muted': '#8E8E93',
+        'muted-text': '#6E6E73',
+        'skeleton': '#C7C7CC',
+        'outline': '#1C1C1E',
+        'light-primary': '#1C1C1E',
+        'light-on-primary': '#FFFFFF',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#1C1C1E',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'banner': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'page-margin': '20px',
+        'xl': '24px',
+        '2xl': '32px',
+        '3xl': '48px',
+      },
+      fontFamily: {
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+</head>
+<body class="bg-canvas text-light-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-[393px] mx-auto bg-canvas flex flex-col justify-between">
+
+    <!-- iOS Status Bar -->
+    <header class="h-11 px-page-margin flex items-center justify-between shrink-0" aria-label="Status bar">
+      <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface tabular-nums">09:41</span>
+      <div class="w-24 h-6 bg-light-primary rounded-full" aria-hidden="true"></div>
+      <div class="flex items-center gap-xs text-light-on-surface" aria-hidden="true">
+        <svg width="16" height="12" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+          <line x1="2" y1="10" x2="2" y2="8"></line>
+          <line x1="6" y1="10" x2="6" y2="6"></line>
+          <line x1="10" y1="10" x2="10" y2="4"></line>
+          <line x1="14" y1="10" x2="14" y2="2"></line>
+        </svg>
+        <svg width="15" height="12" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+          <path d="M2 4.5a8.5 8.5 0 0 1 12 0"></path>
+          <path d="M4.8 7.5a4.5 4.5 0 0 1 6.4 0"></path>
+          <circle cx="8" cy="10.2" r="0.8" fill="currentColor"></circle>
+        </svg>
+        <svg width="22" height="12" viewBox="0 0 22 12" fill="none" stroke="currentColor" stroke-width="1.5">
+          <rect x="1" y="1.5" width="17" height="9" rx="2.5"></rect>
+          <rect x="3" y="3.5" width="11" height="5" rx="1" fill="currentColor" stroke="none"></rect>
+          <line x1="20" y1="4.5" x2="20" y2="7.5" stroke-linecap="round"></line>
+        </svg>
+      </div>
+    </header>
+
+    <!-- Main Authentication Content -->
+    <main class="flex-1 px-page-margin py-3xl flex flex-col justify-center">
+      <div class="flex flex-col items-center text-center mb-2xl gap-lg">
+        <!-- Circular Wireframe Logo Placeholder (80x80px) -->
+        <div class="w-20 h-20 rounded-full border-[1.5px] border-outline bg-light-surface flex items-center justify-center" aria-label="Logo UIN Sunan Kalijaga">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-muted-text">LOGO</span>
+        </div>
+        <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface text-balance max-w-[240px]">
+          Sistem Informasi Akademik
+        </h1>
+      </div>
+
+      <!-- Login Form Stack -->
+      <form class="flex flex-col gap-md" onsubmit="event.preventDefault(); window.location.href=&#39;../02-dashboard-sidebar/DashboardSidebar.html&#39;;">
+        <!-- Username Input -->
+        <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="block">
+          <span class="sr-only font-label text-label-md" data-design-text-token="label-md">Username</span>
+          <div class="h-12 px-md bg-light-surface border-[1.5px] border-outline rounded-md flex items-center gap-md">
+            <span aria-hidden="true" class="text-light-on-surface shrink-0">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="8" r="4"></circle>
+                <path d="M5 20a7 7 0 0 1 14 0"></path>
+              </svg>
+            </span>
+            <input type="text" placeholder="Username" class="w-full bg-transparent border-0 p-0 font-body text-body-md text-light-on-surface placeholder:text-muted-text focus:outline-none focus:ring-0">
+          </div>
+        </label>
+
+        <!-- Password Input -->
+        <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="block">
+          <span class="sr-only font-label text-label-md" data-design-text-token="label-md">Password</span>
+          <div class="h-12 px-md bg-light-surface border-[1.5px] border-outline rounded-md flex items-center gap-md">
+            <span aria-hidden="true" class="text-light-on-surface shrink-0">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="8" cy="14" r="3.5"></circle>
+                <path d="M11 11.5L19 4"></path>
+                <path d="M16 7l2 2"></path>
+                <path d="M18.5 4.5l2 2"></path>
+              </svg>
+            </span>
+            <input type="password" placeholder="Password" class="w-full bg-transparent border-0 p-0 font-body text-body-md text-light-on-surface placeholder:text-muted-text focus:outline-none focus:ring-0">
+          </div>
+        </label>
+
+        <!-- Forgot Password Link -->
+        <div class="flex justify-end">
+          <a href="#lupa-password" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface hover:underline">
+            Lupa password?
+          </a>
+        </div>
+
+        <!-- Primary Login Button -->
+        <div class="pt-sm">
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="w-full h-12 px-lg bg-light-primary text-light-on-primary rounded-md font-label text-label-lg flex items-center justify-center transition-opacity duration-state-change hover:opacity-90">
+            <span data-design-text-token="label-lg">Login</span>
+          </button>
+        </div>
+      </form>
+    </main>
+
+    <!-- iOS Home Indicator -->
+    <footer class="py-sm flex justify-center shrink-0" aria-hidden="true">
+      <div class="w-32 h-1 bg-light-primary rounded-full"></div>
+    </footer>
+
+  </div>
+
+
+</body></html>

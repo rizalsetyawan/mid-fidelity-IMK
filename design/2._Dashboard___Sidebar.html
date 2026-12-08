@@ -1,0 +1,181 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2. Dashboard + Sidebar — SIA UIN Sunan Kalijaga</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="5696c24f58ef80a5===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'canvas': '#F5F5F7',
+        'divider': '#E5E5EA',
+        'muted': '#8E8E93',
+        'muted-text': '#6E6E73',
+        'skeleton': '#C7C7CC',
+        'outline': '#1C1C1E',
+        'light-primary': '#1C1C1E',
+        'light-on-primary': '#FFFFFF',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#1C1C1E',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'banner': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'page-margin': '20px',
+        'xl': '24px',
+        '2xl': '32px',
+        '3xl': '48px',
+      },
+      fontFamily: {
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+</head>
+<body class="bg-canvas text-light-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-[393px] mx-auto bg-light-surface flex flex-col justify-between relative overflow-hidden">
+
+    <!-- iOS Status Bar -->
+    <header class="h-11 px-page-margin flex items-center justify-between shrink-0 relative z-20 bg-canvas/0" aria-label="Status bar">
+      <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface tabular-nums">09:41</span>
+      <div class="w-24 h-6 bg-light-primary rounded-full" aria-hidden="true"></div>
+      <div class="flex items-center gap-xs text-light-on-surface" aria-hidden="true">
+        <svg width="16" height="12" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+          <line x1="2" y1="10" x2="2" y2="8"></line>
+          <line x1="6" y1="10" x2="6" y2="6"></line>
+          <line x1="10" y1="10" x2="10" y2="4"></line>
+          <line x1="14" y1="10" x2="14" y2="2"></line>
+        </svg>
+        <svg width="15" height="12" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+          <path d="M2 4.5a8.5 8.5 0 0 1 12 0"></path>
+          <path d="M4.8 7.5a4.5 4.5 0 0 1 6.4 0"></path>
+          <circle cx="8" cy="10.2" r="0.8" fill="currentColor"></circle>
+        </svg>
+        <svg width="22" height="12" viewBox="0 0 22 12" fill="none" stroke="currentColor" stroke-width="1.5">
+          <rect x="1" y="1.5" width="17" height="9" rx="2.5"></rect>
+          <rect x="3" y="3.5" width="11" height="5" rx="1" fill="currentColor" stroke="none"></rect>
+          <line x1="20" y1="4.5" x2="20" y2="7.5" stroke-linecap="round"></line>
+        </svg>
+      </div>
+    </header>
+
+    <!-- Split Workspace: Open Left Sidebar (75%) + Visible Main Header/Base (25%) -->
+    <div class="flex-1 flex min-h-0">
+      <!-- Open Left Navigation Drawer (~75% width) -->
+      <aside class="w-3/4 bg-canvas border-r-[1.5px] border-outline px-page-margin py-lg flex flex-col justify-between" aria-label="Menu navigasi">
+        <div class="flex flex-col gap-xl">
+          <!-- Profile Picture Placeholder (48x48px) -->
+          <div class="flex items-center gap-md">
+            <div class="w-12 h-12 rounded-full border-[1.5px] border-outline bg-light-surface shrink-0 flex items-center justify-center" aria-label="Foto profil">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="8.5" r="3.5"></circle>
+                <path d="M5.5 19.5a6.5 6.5 0 0 1 13 0"></path>
+              </svg>
+            </div>
+          </div>
+
+          <!-- Three Horizontal Wireframe Skeleton Menu Items -->
+          <nav class="flex flex-col gap-lg" aria-label="Pilihan menu lain">
+            <div class="h-3 w-4/5 bg-skeleton rounded-full" aria-hidden="true"></div>
+            <div class="h-3 w-3/4 bg-skeleton rounded-full" aria-hidden="true"></div>
+            <div class="h-3 w-5/6 bg-skeleton rounded-full" aria-hidden="true"></div>
+          </nav>
+
+          <!-- Full-width 1px Horizontal Divider -->
+          <div class="h-px w-full bg-divider" aria-hidden="true"></div>
+
+          <!-- Active Section: Persuratan -->
+          <div class="flex flex-col gap-md">
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">
+              Persuratan
+            </h2>
+            <div class="pl-md flex flex-col gap-md">
+              <div class="h-3 w-3/4 bg-skeleton rounded-full" aria-hidden="true"></div>
+              <div class="h-3 w-2/3 bg-skeleton rounded-full" aria-hidden="true"></div>
+              <!-- Active Selected Item: Pengajuan surat -->
+              <a href="../03-pengajuan-surat/PengajuanSurat.html" aria-current="page" class="py-sm px-md -ml-md rounded-md bg-light-surface border-[1.5px] border-outline flex items-center">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Pengajuan surat</span>
+              </a>
+              <!-- Unselected Item: Live tracker -->
+              <a href="../06-live-tracker-proses/LiveTrackerProses.html" class="py-xs flex items-center hover:underline">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Live tracker</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom-pinned Utility Item: Setting -->
+        <div class="pt-lg border-t border-divider">
+          <a href="#setting" class="flex items-center gap-md py-sm text-light-on-surface">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="3"></circle>
+              <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.604.852.997 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+            </svg>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Setting</span>
+          </a>
+        </div>
+      </aside>
+
+      <!-- Visible Right Dashboard Strip (25%) with Top-Right Hamburger Toggle -->
+      <main class="w-1/4 bg-light-surface p-md flex flex-col items-end">
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" onclick="window.location.href=&#39;../03-pengajuan-surat/PengajuanSurat.html&#39;" aria-label="Tutup menu navigasi" class="w-10 h-10 rounded-md flex items-center justify-center text-light-on-surface hover:bg-canvas">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </main>
+    </div>
+
+    <!-- iOS Home Indicator -->
+    <footer class="py-sm flex justify-center shrink-0 bg-canvas/0 relative z-20" aria-hidden="true">
+      <div class="w-32 h-1 bg-light-primary rounded-full"></div>
+    </footer>
+
+  </div>
+
+
+</body></html>

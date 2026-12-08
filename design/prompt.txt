@@ -1,0 +1,31 @@
+Build an interactive mobile-first web prototype (centered 393×852 iOS viewport frame on desktop) for SIA UIN Sunan Kalijaga (Academic Information System) with a strict monochrome Apple HIG mid-fidelity wireframe aesthetic.
+Visual & Design Rules:
+
+
+Strict Monochrome Palette: Canvas background #F5F5F7, elevated cards/modals/sheets #FFFFFF, dividers/disabled fills #E5E5EA, primary charcoal #1C1C1E with uniform 1.5px strokes, skeleton bars #C7C7CC / #8E8E93, and secondary text #6E6E73. No colors, gradients, drop shadows, or blur effects.
+
+Typography & Corners: Clean geometric sans-serif (Inter), 24px modal radius, 20px notification banner radius, 16px dropzone card radius, 12px input/button radius, and 9999px pill skeleton bars.
+
+System Chrome: Minimal monochrome iOS status bar (time, Dynamic Island pill, signal/Wi-Fi/battery icons) and bottom home indicator on every screen.
+
+Language & Placeholders: Preserve exact Indonesian labels; use rounded gray skeleton bars for unlabelled menu items and document body lines (no Lorem Ipsum).
+9 Connected Screens & Interactive Flow:
+
+
+Menu Login: Centered 80×80 circular logo placeholder, two-line title "Sistem Informasi Akademik", "Username" input (user icon), "Password" input (key icon), right-aligned "Lupa password?" link, and solid charcoal "Login" button → navigates to Screen 2.
+
+Dashboard + Sidebar: Open left navigation drawer (75% width, #F5F5F7, 1.5px right border) with 48×48 circular avatar, 3 skeleton menu bars, horizontal divider, "Persuratan" section containing 2 skeleton sub-items, active/selected "Pengajuan surat" pill → navigates to Screen 3, unselected "Live tracker" item → navigates to Screen 6, and bottom-pinned gear icon + "Setting". Top-right hamburger icon on the remaining 25% header closes to Screen 3.
+
+Pengajuan Surat & Upload Persyaratan: Top-left hamburger icon (opens Screen 2), "Surat aktif" dropdown with document icon and chevron, "Persyaratan" list ("1. KTM", "2. Pas foto", "3." + skeleton bar, "4." + skeleton bar), interactive dashed "Upload" / "Upload persyaratan" dropzone (toggles attached file state on click), and "Konfirmasi" button → navigates to Screen 4.
+
+Konfirmasi Auto-Fill Data Surat: Top-left hamburger icon, "Konfirmasi auto-fill data" heading, compact 80×80 document preview box, 2-column form with trailing * ("Nama" = "Nahrin", "TTL" = skeleton bar, "Domisili" = "Nologaten", "NIM" = "26106050100", plus a skeleton label + skeleton input), inline note "* masih ada data yang belum diisi", and "Konfirmasi" button → navigates to Screen 5.
+
+Pop-up Selesai: Underlying Screen 4 dimmed by #E5E5EA at 65% opacity, centered white modal (24px radius) with 64×64 circular checkmark icon, "Surat telah berhasil diajukan", "Live track" primary button → Screen 6, and "Kembali ke menu" outlined secondary button → Screen 2.
+
+Live Tracker (Sedang Diproses): Top-left hamburger icon, "Live tracker Pengajuan Surat", 4-step vertical timeline with 1.5px connector line: 1. Masuk ke sistem (selesai) (check), 2. Verifikasi TU (diproses) (radial spinner — clicking advances to Screen 7), 3. Pembuatan QR (belum) (empty circle), 4. Surat selesai dibuat (belum) (empty circle), and disabled gray "Download" button.
+
+Notifikasi Live Tracker (iOS Lock Screen): Off-white lock screen with floating white notification banner ("SIA" / "Surat sudah selesai") below the Dynamic Island and large centered "15:51" digital clock. Clicking the notification banner opens Screen 8.
+
+Live Tracker (Selesai): Same layout as Screen 6 with all 4 steps completed with checkmarks ("Masuk ke sistem (selesai)", "Verifikasi TU (selesai)", "Pembuatan QR (selesai)", "Surat sudah selesai (selesai)") and enabled solid charcoal "Download" button → navigates to Screen 9.
+
+Surat ber-QR (Document Preview): White A4-proportioned letter sheet (12px radius, 16px outer margin) with 40×40 circular institution logo + 3 letterhead skeleton bars, horizontal divider, centered "Surat Aktif Mahasiswa", skeleton paragraph blocks, and 64×64 wireframe QR code in the bottom-right corner (clicking returns to Screen 8). You can hotlink images from the html

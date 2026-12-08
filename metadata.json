@@ -1,0 +1,6 @@
+{
+  "name": "SIA UIN Sunan Kalijaga",
+  "description": "Prototipe interaktif Sistem Informasi Akademik dan layanan pengajuan surat mahasiswa UIN Sunan Kalijaga.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

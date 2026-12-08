@@ -1,0 +1,133 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>7. Notifikasi Live Tracker — SIA UIN Sunan Kalijaga</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="5696c24f58ef80a5===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'canvas': '#F5F5F7',
+        'divider': '#E5E5EA',
+        'muted': '#8E8E93',
+        'muted-text': '#6E6E73',
+        'skeleton': '#C7C7CC',
+        'outline': '#1C1C1E',
+        'light-primary': '#1C1C1E',
+        'light-on-primary': '#FFFFFF',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#1C1C1E',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'banner': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'page-margin': '20px',
+        'xl': '24px',
+        '2xl': '32px',
+        '3xl': '48px',
+      },
+      fontFamily: {
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+</head>
+<body class="bg-canvas text-light-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-[393px] mx-auto bg-canvas flex flex-col justify-between">
+
+    <!-- iOS Status Bar -->
+    <header class="h-11 px-page-margin flex items-center justify-between shrink-0" aria-label="Status bar">
+      <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface tabular-nums">15:51</span>
+      <div class="w-24 h-6 bg-light-primary rounded-full" aria-hidden="true"></div>
+      <div class="flex items-center gap-xs text-light-on-surface" aria-hidden="true">
+        <svg width="16" height="12" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+          <line x1="2" y1="10" x2="2" y2="8"></line>
+          <line x1="6" y1="10" x2="6" y2="6"></line>
+          <line x1="10" y1="10" x2="10" y2="4"></line>
+          <line x1="14" y1="10" x2="14" y2="2"></line>
+        </svg>
+        <svg width="15" height="12" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+          <path d="M2 4.5a8.5 8.5 0 0 1 12 0"></path>
+          <path d="M4.8 7.5a4.5 4.5 0 0 1 6.4 0"></path>
+          <circle cx="8" cy="10.2" r="0.8" fill="currentColor"></circle>
+        </svg>
+        <svg width="22" height="12" viewBox="0 0 22 12" fill="none" stroke="currentColor" stroke-width="1.5">
+          <rect x="1" y="1.5" width="17" height="9" rx="2.5"></rect>
+          <rect x="3" y="3.5" width="11" height="5" rx="1" fill="currentColor" stroke="none"></rect>
+          <line x1="20" y1="4.5" x2="20" y2="7.5" stroke-linecap="round"></line>
+        </svg>
+      </div>
+    </header>
+
+    <!-- Lock Screen Content -->
+    <main class="flex-1 px-page-margin py-lg flex flex-col items-center gap-3xl">
+      <!-- Top Floating Apple-Style Notification Banner (20px radius) -->
+      <article data-component-id="card-banner" data-component-type="card" data-component-variant="outlined" onclick="window.location.href=&#39;../08-live-tracker-selesai/LiveTrackerSelesai.html&#39;" class="w-full bg-light-surface border-[1.5px] border-outline rounded-banner p-lg flex items-center gap-md cursor-pointer hover:opacity-90 transition-opacity duration-state-change" aria-label="Notifikasi SIA">
+        <div class="w-10 h-10 rounded-full border-[1.5px] border-outline bg-canvas shrink-0 flex items-center justify-center" aria-hidden="true">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">SIA</span>
+        </div>
+        <div class="min-w-0 flex-1">
+          <h2 data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">SIA</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Surat sudah selesai</p>
+        </div>
+      </article>
+
+      <!-- Large Bold Centered iOS Lock-Screen Digital Clock -->
+      <div class="pt-xl flex flex-col items-center justify-center" aria-label="Jam 15:51">
+        <svg width="220" height="80" viewBox="0 0 220 80" role="img" aria-label="15:51">
+          <text x="110" y="62" text-anchor="middle" fill="#1C1C1E" font-family="Inter, sans-serif" font-size="68" font-weight="700" letter-spacing="-2">15:51</text>
+        </svg>
+      </div>
+    </main>
+
+    <!-- iOS Home Indicator -->
+    <footer class="py-sm flex justify-center shrink-0" aria-hidden="true">
+      <div class="w-32 h-1 bg-light-primary rounded-full"></div>
+    </footer>
+
+  </div>
+
+
+</body></html>
